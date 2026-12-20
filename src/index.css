@@ -1,0 +1,4 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid #a994ff;outline-offset:2px}
